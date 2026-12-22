@@ -1,5 +1,5 @@
 const DATA = {
-  "update_time": "2026-12-22 16:27",
+  "update_time": "2026-12-22 19:59",
   "summary": {
     "rec_count": 30,
     "avg_score": 37.3,
